@@ -1,0 +1,9 @@
+airflow.db
+logs/
+__pycache__/
+*.pyc
+.env
+.venv/
+dags/data/
+simple_auth_manager_passwords.json.generated
+airflow.cfg
