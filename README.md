@@ -1,7 +1,7 @@
 # SEN 337 Assignment 3: Airflow DAGs
 
-**Name:** <MAHAM SHOUKAT>
-**Enrollment number:** <02-13232-011>
+**Name:** MAHAM SHOUKAT
+**Enrollment number:** 02-13232-011
 
 ## DAGs
 
